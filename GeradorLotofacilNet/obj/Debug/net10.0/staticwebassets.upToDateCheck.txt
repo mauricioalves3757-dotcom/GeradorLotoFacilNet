@@ -1,0 +1,6 @@
+wwwroot\css\style.css
+wwwroot\index.html
+wwwroot\js\app.js
+C:\Projetos e sites\LotteryGenerator\wwwroot\css\style.css
+C:\Projetos e sites\LotteryGenerator\wwwroot\index.html
+C:\Projetos e sites\LotteryGenerator\wwwroot\js\app.js
