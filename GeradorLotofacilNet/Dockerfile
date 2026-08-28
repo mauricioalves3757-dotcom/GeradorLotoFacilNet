@@ -13,7 +13,6 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
 WORKDIR /app
 COPY --from=build /app/publish .
 
-# Render/Fly/Railway inject $PORT — ASP.NET Core listens on it
 ENV ASPNETCORE_URLS=http://+:8080
 EXPOSE 8080
 
